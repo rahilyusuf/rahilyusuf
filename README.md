@@ -1,11 +1,6 @@
-
 <div align="center">
 
-# Rahil Yusuf Abubakkar
-
-### Software Engineer | Agentic AI | Backend & Cloud Engineering
-
-*Building intelligent, scalable and reliable software systems.*
+<img src="Rahil Yusuf Abubakkar — Cloud AI Engineer.png" alt="Rahil Yusuf Abubakkar - Software Engineer" width="100%" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/rahil-yusuf-993700298/)
 [![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github)](https://github.com/rahilyusuf?tab=repositories)
