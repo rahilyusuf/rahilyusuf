@@ -245,6 +245,41 @@ Google Cloud Advanced Bootcamp Attendance Badge
 
 <div align="center">
 
+
+<!-- <div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=rahilyusuf&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics &hide_rank=true"/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahilyusuf&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages"/>
+
+</div>
+
+### Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rahilyusuf&theme=github-dark&hide_border=true&area=true" alt="GitHub Contribution Activity"/>
+
+</div> -->
+
+
+
+## GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rahilyusuf&show_icons=true&theme=github_dark&hide_border=true&hide_rank=true&hide=issues,contribs" alt="GitHub Statistics"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahilyusuf&layout=compact&theme=github_dark&hide_border=true&card_width=420" alt="Most Used Languages"/>
+
+</div>
+
+---
+
+
+---
+
+
 ### Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/rahil-yusuf-993700298/)
