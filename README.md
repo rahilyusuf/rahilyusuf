@@ -125,10 +125,107 @@ using structured tools and agent orchestration.
 
 ## Professional Certifications
 
-| Certification | Issuer | Earned |
-|---|---|---|
-| Professional Cloud Developer | Google Cloud | August 2026 |
-| Associate Cloud Engineer | Google Cloud | December 2025 |
+
+## Certifications & Professional Credentials
+
+### Google Cloud Certifications
+
+<div align="center">
+<table>
+<tr>
+<td align="center" width="50%">
+<a href="https://www.credly.com/badges/d3df1af2-4b89-45ca-a204-c82de65aae00/public_url">
+<img src="./professional-cloud-developer-certification%20%282%29.png" width="150" alt="Professional Cloud Developer"/>
+</a>
+<br/>
+<b>Professional Cloud Developer</b>
+<br/>
+Google Cloud Certified
+<br/>
+<sub>Aug 2026 – Aug 2028</sub>
+<br/>
+<a href="https://www.credly.com/badges/d3df1af2-4b89-45ca-a204-c82de65aae00/public_url">Verify Credential ↗</a>
+</td>
+<td align="center" width="50%">
+<a href="https://www.credly.com/badges/89e91bdc-07ec-4664-b7c3-c6f163f61dad/public_url">
+<img src="./associate-cloud-engineer-certification.png" width="150" alt="Associate Cloud Engineer"/>
+</a>
+<br/>
+<b>Associate Cloud Engineer</b>
+<br/>
+Google Cloud Certified
+<br/>
+<sub>Dec 2025 – Dec 2028</sub>
+<br/>
+<a href="https://www.credly.com/badges/89e91bdc-07ec-4664-b7c3-c6f163f61dad/public_url">Verify Credential ↗</a>
+</td>
+</tr>
+</table>
+</div>
+
+### Gemini Enterprise — Certified Partner Specialist
+
+<div align="center">
+<table>
+<tr>
+<td align="center" width="50%">
+<a href="https://www.credly.com/badges/a63b7bad-8024-4536-b951-566f437743eb/public_url">
+<img src="./certified-partner-specialist-gemini-enterprise-agen%20%282%29.png" width="150" alt="Gemini Enterprise Agent Development"/>
+</a>
+<br/>
+<b>Gemini Enterprise Agent Development</b>
+<br/>
+Certified Partner Specialist
+<br/>
+<sub>Aug 2026 – Feb 2027</sub>
+<br/>
+<a href="https://www.credly.com/badges/a63b7bad-8024-4536-b951-566f437743eb/public_url">Verify Credential ↗</a>
+</td>
+<td align="center" width="50%">
+<a href="https://www.credly.com/badges/57e02846-24dd-4d53-b889-41e591cbfcab/public_url">
+<img src="./certified-partner-specialist-gemini-enterprise-depl.png" width="150" alt="Gemini Enterprise Deployment"/>
+</a>
+<br/>
+<b>Gemini Enterprise Deployment</b>
+<br/>
+Certified Partner Specialist
+<br/>
+<sub>Aug 2026 – Feb 2027</sub>
+<br/>
+<a href="https://www.credly.com/badges/57e02846-24dd-4d53-b889-41e591cbfcab/public_url">Verify Credential ↗</a>
+</td>
+</tr>
+</table>
+</div>
+
+### Advanced Technical Training
+
+<div align="center">
+
+<a href="https://www.credly.com/badges/58006ba3-eb0a-45ae-a330-a040ba330511/public_url">
+<img src="./gemini-enterprise-forward-deployed-engineer-bootcam.1.png" width="150" alt="Gemini Enterprise Forward Deployed Engineer"/>
+</a>
+
+**Gemini Enterprise — Forward Deployed Engineer**
+
+Google Cloud Advanced Bootcamp Attendance Badge
+
+<sub>November 2026</sub>
+
+[Verify Credential ↗](https://www.credly.com/badges/58006ba3-eb0a-45ae-a330-a040ba330511/public_url)
+
+</div>
+
+---
+
+<div align="center">
+
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-Certified-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Credentials](https://img.shields.io/badge/Credly-21_Earned_Credentials-FF6B00?style=for-the-badge&logo=credly&logoColor=white)
+
+</div>
+
+---
 
 ---
 
